@@ -27,16 +27,16 @@ My background in infrastructure gives me something most IAM specialists don't ha
 
 ## Current Project
 
-### 🏗️ [IAM Engineering Portfolio — Microsoft Entra ID](https://github.com/SebaDiezV/iam-entra-portfolio)
+### 🤖 [NHI Governance — Microsoft Entra ID](https://github.com/SebaDiezV/nhi-governance-entra)
 
-A hands-on IGA portfolio simulating a real-world enterprise IAM implementation with GDPR compliance.
+A Non-Human Identity (NHI) governance portfolio using Microsoft Entra ID and PowerShell..
 
-| Phase | Topic | Status |
-|-------|-------|--------|
-| Phase 1 | Automated User Onboarding & IGA Foundations | ✅ Complete |
-| Phase 2 | Conditional Access Policies | ✅ Complete |
-| Phase 3 | Privileged Identity Management (PIM) | ✅ Complete |
-| Phase 4 | Access Reviews & Lifecycle Automation | ✅ Complete |
+| Module | Topic | Status |
+|---|---|---|
+| Module 1 | Foundations — App Registrations, Service Principals & Managed Identities | ✅ Complete |
+| Module 2 | Secure App Registration & Certificate-based Auth | ✅ Complete |
+| Module 3 | Managed Identity Configuration | ✅ Complete |
+| Module 4 | NHI Audit & Governance Automation | ✅ Complete |
 
 **Stack:** Microsoft Entra ID · PowerShell 7 · Microsoft Graph API · Entra ID P2 · GDPR Framework
 
